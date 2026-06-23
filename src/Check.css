@@ -1,0 +1,121 @@
+.check-container{
+    height:500px;
+    width:400px;
+    background-color: rgb(219, 215, 208);
+    margin: 20px;
+    display: flex;
+    align-items: center;
+    /* justify-content: center; */
+    padding: 20px;
+    gap: 20px;
+}
+.pie{
+    
+    height:500px;
+    width: 400px;
+    background-color: rgb(219, 215, 208);
+    margin-left:200px;
+    padding:20px;
+    margin-bottom: 40px;
+    margin-right: 30px;
+        
+}
+
+.header{
+    display: flex;
+    justify-content: center;
+    background-color: rgb(78, 102, 126);
+    width: 700px;
+    border: 2px solid black;
+    border-radius: 20px;
+    margin-left: 120px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+.heading{
+    font: 1em sans-serif;
+    font-size: large;
+    color: rgb(10, 89, 89);
+    font-weight: bold;
+}
+.input-btn{
+    height: 30px;
+    width: 200px;
+    border: 2px solid black;
+    border-radius: 10px;
+   
+}
+.radio-btn{
+    font-size: 20px;
+    height: 20px;
+    width: 20px;
+    margin-right: 5px;
+    
+}
+#calculate-btn{
+    height:40px;
+    width: 100px;
+    border: 2px solid black;
+    border-radius: 10px;
+    margin-left: 50px;
+    margin-top: 10px;
+    background-color: rgb(137, 132, 138);
+    color: white;
+}
+
+.result{
+    font-size: 40px;
+    font-weight: bold;
+    /* margin-left: 180px; */
+    color: rgb(92, 5, 89);
+}
+.title{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgb(82, 8, 150);
+}
+
+/* --------------------------------------------------- */
+.legend {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.color-box {
+  width: 15px;
+  height: 15px;
+  border-radius: 3px;
+}
+
+.underweight {
+  background-color: #7ea2c8;
+}
+
+.normal {
+  background-color: #8ad6a2;
+}
+
+.overweight {
+  background-color: #d8dd8a;
+}
+
+.obese {
+  background-color: #d99098;
+}
+
+
+.quote{
+  color: rgb(26, 164, 123);
+}
